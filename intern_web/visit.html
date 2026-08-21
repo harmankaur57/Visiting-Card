@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    
+    <title>Visiting card</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            align-items: center;
+        }
+
+        body {
+            margin: 0;
+            background: grey;
+            font-family: Arial, sans-serif;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .page {
+            background: white;
+            width: 700px;
+            padding: 30px;
+            margin-left: 190px;
+        }
+
+        /* Common Card Styling */
+        .card {
+            width: 100%;
+            height: 285px;
+            background: #373248;
+            margin-bottom: 40px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* FRONT CARD */
+
+        .front-content {
+            text-align: center;
+            width: 75%;
+        }
+
+        .front-content h1 {
+            color: white;
+            font-size: 30px;
+            font-weight: normal;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        .profession {
+            color: white;
+            font-size: 16px;
+            letter-spacing: 2px;
+            margin-top: 2px;
+        }
+
+        .details {
+            background: #506b7a;
+            border-radius: 15px;
+            padding: 20px 25px;
+            margin-top: 10px;
+
+        }
+
+        .detail {
+            display: flex;
+            align-items: center;
+            margin: 6px 0;
+        }
+
+        .icon {
+            width: 25px;
+            color: white;
+            font-size: 18px;
+        }
+
+        .detail p {
+            background: white;
+            border-radius: 20px;
+            padding: 5px 15px;
+            margin: 0;
+            flex: 1;
+            text-align: left;
+            color: #333;
+        }
+
+        /* BACK CARD */
+
+        .back-content {
+            width: 75%;
+            height: 150px;
+            background: #506b7a;
+            border-radius: 15px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo img{
+            width: 70px;
+            height: 70px;
+            background: white;
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 35px;
+            color: #373248;
+        }
+
+        .company {
+            color: white;
+            font-size: 23px;
+            letter-spacing: 7px;
+            margin-top: 12px;
+        }
+
+        .tagline {
+            color: white;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+         <div class="page">
+
+        <!-- FRONT SIDE -->
+        <div class="card">
+
+            <div class="front-content">
+
+                <h1>HARMAN KAUR</h1>
+
+                <div class="profession">
+                    FRONT-END WEB DESIGNER
+                </div>
+
+                <div class="details">
+
+                    <div class="detail">
+                        <span class="icon">⌂</span>
+                        <p>Sector 69 industrial area Molhali,Chandigarh</p>
+                    </div>
+
+                    <div class="detail">
+                        <span class="icon">☎</span>
+                        <p>9518254981</p>
+                    </div>
+
+                    <div class="detail">
+                        <span class="icon">✉</span>
+                        <p>harmankaur35058@gmail.com</p>
+                    </div>
+
+                    <div class="detail">
+                        <span class="icon">🌐</span>
+                        <p>www.harman.com</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+         <!-- BACK SIDE -->
+        <div class="card">
+
+            <div class="back-content">
+
+                <div class="logo">
+                    <img src="Logo.png" alt="">
+                </div>
+
+                <div class="company">
+                    Kahlon's tech Pvt. Lts
+                </div>
+
+                <div class="tagline">
+                    Technology That Drives Success
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    </div>
+</body>
+</html>
